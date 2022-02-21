@@ -10,11 +10,15 @@ If you want to analyze the KAS-seq data from a rare species using KAS-pipe2, fee
 
 ## 2. Do I need to install or activate KAS-pipe2 conda environment every time I use KAS-pipe2? 
 
-KAS-pipe2 included many popular tools people use in the NGS field, e.g bwa, bowtie2, deeptools, bedtools, samtools or homer. So after the installation of KAS-pipe2, you need to make sure all the required tools can be revoked in your system via 'KAS-pipe2 install -check', if all of the required tools have been already installed in your system, you don't need to activate KAS-pipe2 conda environment when you use KAS-pipe2. However, I still recommend you activate KAS-pipe2 conda environment when you want to generate some plots or perform differential KAS-seq analysis, because these tools usually need to load some R packages.
+KAS-pipe2 included many popular tools people use in the NGS field, e.g bwa, bowtie2, deeptools, bedtools, samtools or homer. If you don't want to activate KAS-pipe2 conda environment when you use KAS-pipe2, you need to make sure all the required tools can be revoked in your system, which can be check via 'KAS-pipe2 install -check' in the terminal. However, I still recommend you activate KAS-pipe2 conda environment when you want to generate some plots or perform differential KAS-seq analysis, because these tools usually need to load some R packages.
 
-## 3. How can I tell if my KAS-seq or spKAS-seq is working well? 
+## 3. How can I tell if my KAS-seq or spKAS-seq data are working well? 
+
+If KAS-seq or spKAS-seq data are working well can be determined using by many ways: 1) Peaks number, >=40,000. or Fraction of reads in peaks (FRiP) >=20%. 2) Typical 'valley' pattern of KAS-seq signals on genetic regions can be seen in the heatmap or metagene profiles, sharp peaks arounds TSS, broad-basal enrichment on gene body and broad-strong enrichment on terminator regions. 3) Visualize KAS-seq data on genome browser (UCSC, igv or WashU Epigenome Browser) and many significant KAS-seq peaks can be seen especially on genetic regions.
 
 ## 4. How many mapped reads are required for regular KAS-seq or spKAS-seq data?
+
+I recommend that you can run a saturation analysis using 'KAS-pipe2 saturation'. Basically, 40M deduplicated mapped reads should be enough for a regular KAS-seq assay. You can calculate how many raw sequencings reads you need from sequencing facility by the mapping ratio (~95%) and duplication ratios (20%-40%) for most KAS-seq data in our lab.
 
 ## 5. How to determine the library complexity?
 
