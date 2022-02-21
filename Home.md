@@ -18,7 +18,7 @@ If KAS-seq or spKAS-seq data are working well can be determined using by many wa
 
 ## 4. How many mapped reads are required for regular KAS-seq or spKAS-seq data?
 
-I recommend that you can run a saturation analysis using 'KAS-pipe2 saturation'. Basically, 40M deduplicated mapped reads should be enough for a regular KAS-seq assay. You can calculate how many raw sequencings reads you need from sequencing facility by the mapping ratio (~95%) and duplication ratios (20%-40%) for most KAS-seq data in our lab.
+I recommend you can run a saturation analysis using 'KAS-pipe2 saturation'. Basically, 40M deduplicated mapped reads should be enough for a regular KAS-seq assay. You can calculate how many raw sequencings reads you need from sequencing facility by the mapping ratio (~95%) and duplication ratios (20%-40%) for most KAS-seq data in our lab.
 
 ## 5. How to determine the library complexity?
 
