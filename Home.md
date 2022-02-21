@@ -30,11 +30,13 @@ We recommend that you can normalize the KAS-seq data based on deduplicated mappe
 
 ## 6. What is single-stranded enhancers?
 
-Single-stranded enhancers are those 
+Single-stranded enhancers are those enhancers with KAS-seq peaks, which are generally active enhancers with higher activity and enrich unique sequence motifs. We found that all of these single-stranded enhancers are with ATAC-seq peaks and Pol2 binding, some of them are with eRNA transcription.   
 
-## 7. What is the pausing index?
+## 7. What is the pausing index? and how the pausing index can be calculated using KAS-seq?
 
-## 8. What is the termination index?
+Pause index is defined as the ratio of pause peak density to gene body density.
+
+## 8. What is the termination index? 
 
 ## 9. Which region type can I use to perform regular or time-course (TC) differential KAS-seq analysis?
 
