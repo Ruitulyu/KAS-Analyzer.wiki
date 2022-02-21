@@ -18,13 +18,19 @@ If KAS-seq or spKAS-seq data are working well can be determined using by many wa
 
 ## 4. How many mapped reads are required for regular KAS-seq or spKAS-seq data?
 
-I recommend you can run a saturation analysis using 'KAS-pipe2 saturation'. Basically, 40M deduplicated mapped reads should be enough for a regular KAS-seq assay. You can calculate how many raw sequencings reads you need from sequencing facility by the mapping ratio (~95%) and duplication ratios (20%-40%) for most KAS-seq data in our lab.
+We recommend you can run a saturation analysis using 'KAS-pipe2 saturation'. Basically, 40M deduplicated mapped reads should be enough for a regular KAS-seq assay. You can calculate how many raw sequencings reads you need from sequencing facility by the mapping ratio (~95%) and duplication ratios (20%-40%) for most KAS-seq data in our lab.
 
 ## 5. How to determine the library complexity?
 
+KAS-pipe2 provide a subcommand (KAS-pipe2 complexity) to calculate the library complexity metric of (sp)KAS-seq data, including PCR Bottlenecking coefficient and Non-Redundant Fraction (NRF).
+
 ## 6. How to perform normalization for KAS-seq data? 
 
+We recommend that you can normalize the KAS-seq data based on deduplicated mapped reads if spike-in normalization is not available. Normalization factors can be calculated to make sure the number of deduplicated reads between KAS-seq data at the same level, then generate the normalized KAS-seq density file (bedGraph) based on normalization factors using 'KAS-pipe2 normalize'.
+
 ## 6. What is single-stranded enhancers?
+
+Single-stranded enhancers are those 
 
 ## 7. What is the pausing index?
 
