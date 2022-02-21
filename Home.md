@@ -34,13 +34,15 @@ Single-stranded enhancers are those enhancers with KAS-seq peaks, which are gene
 
 ## 7. What is the pausing index? and how the pausing index can be calculated using KAS-seq?
 
-Pause index is defined as the ratio of pause peak density to gene body density.
+As we all know that Pol II pauses in the proximity of the promoter on a large fraction of transcribed genes, and transcription initiation and elongation of transcripts are under distinct control. Pausing index is defined as the ratio of pause peak density to gene body density. Previously, people usually used nascent RNA density calculated from GRO-seq to calculate pausing index, in KAS-pipe2, we use ssDNA density calculated from KAS-seq data.
 
 ## 8. What is the termination index? 
 
-## 9. Which region type can I use to perform regular or time-course (TC) differential KAS-seq analysis?
+Transcription termination is the process where a nascent RNA is released from its complex with RNA polymerase and the DNA template. Termination index is defined as the ratio of terminator peak density to gene body density, which can be interpreted as the degree of difficulty that Pol2 leaves its DNA template. Termination index can only be calculated using KAS-seq data and KAS-pipe2. 
 
-## 10. How many replicates are required to perform a differential KAS-seq analysis? 
+## 9. How many replicates are required to perform a differential KAS-seq analysis? 
+
+We recommend at least 3 replicates for differential KAS-seq analysis per condition. We mainly use DESeq2 to perform differential KAS-seq analysis, higher replicate numbers can marginally minimize false positives.
 
 ## My question wasn't answered here
 Please post your question to the [github discussion](https://github.com/Ruitulyu/KAS-pipe2/discussions) and ask your question there.
