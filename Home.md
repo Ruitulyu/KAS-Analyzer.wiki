@@ -28,9 +28,9 @@ KAS-pipe2 provide a subcommand (KAS-pipe2 complexity) to calculate the library c
 
 We recommend that you can normalize the KAS-seq data based on deduplicated mapped reads if spike-in normalization is not available. Normalization factors can be calculated to make sure the number of deduplicated reads between KAS-seq data at the same level, then generate the normalized KAS-seq density file (bedGraph) based on normalization factors using 'KAS-pipe2 normalize'.
 
-## 6. What is single-stranded enhancers?
+## 6. What are single-stranded enhancers?
 
-Single-stranded enhancers are those enhancers with KAS-seq peaks, which are generally active enhancers with higher activity and enrich unique sequence motifs. We found that all of these single-stranded enhancers are with ATAC-seq peaks and Pol2 binding, some of them are with eRNA transcription.   
+Single-stranded enhancers are those enhancers with KAS-seq peaks, which are 'single-stranded' active enhancers with higher activity and enrich unique sequence motifs. We found that all of these single-stranded active enhancers are with ATAC-seq peaks and Pol2 binding, some of them are with stable eRNA transcription.   
 
 ## 7. What is the pausing index? and how the pausing index can be calculated using KAS-seq?
 
