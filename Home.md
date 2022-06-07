@@ -6,15 +6,15 @@
 
 ## 1. How to analyze KAS-seq data from species, which is not supported in KAS-pipe2?
 
-If you want to analyze the KAS-seq data from a rare species using KAS-pipe2, feel free to send the reference genome sequence and gene annotation to the authors: lvruitu@gmail.com or post the download link to KAS-pipe2 GitHub [issue](https://github.com/Ruitulyu/KAS-pipe2/issues) or [discussion](https://github.com/Ruitulyu/KAS-pipe2/discussions) session. We will update the new species to KAS-pipe2 as soon as possible. 
+Whether you want to analyze the KAS-seq data from a rare species using KAS-pipe2, feel free to send the reference genome sequence and gene annotation to the authors: lvruitu@gmail.com or post the download link to KAS-pipe2 GitHub [issue](https://github.com/Ruitulyu/KAS-pipe2/issues) or [discussion](https://github.com/Ruitulyu/KAS-pipe2/discussions) session. We will update the new species to KAS-pipe2 as soon as possible. 
 
 ## 2. Do I need to install or activate KAS-pipe2 conda environment every time I use KAS-pipe2? 
 
-KAS-pipe2 included many popular tools people use in the NGS field, e.g bwa, bowtie2, deeptools, bedtools, samtools or homer. If you don't want to activate KAS-pipe2 conda environment when you use KAS-pipe2, you need to make sure all the required tools can be revoked in your system, which can be check via 'KAS-pipe2 install -check' in the terminal. However, I still recommend you activate KAS-pipe2 conda environment when you want to generate some plots or perform differential KAS-seq analysis, because these tools usually need to load some R packages.
+KAS-pipe2 included many top-performing tools in the NGS field, e.g bwa, bowtie2, deeptools, bedtools, samtools, macs2 or homer. If you don't want to activate KAS-pipe2 conda environment when you use KAS-pipe2, you need to make sure all the required tools can be revoked in your system, which can be check via 'KAS-pipe2 install -check' in the terminal. However, I still recommend you activate KAS-pipe2 conda environment when you want to generate some plots or perform differential KAS-seq analysis, because these tools usually need to load some R packages.
 
 ## 3. How can I tell if my KAS-seq or spKAS-seq data are working well? 
 
-If KAS-seq or spKAS-seq data are working well can be determined using by many ways: 1) Peaks number, >=40,000. or Fraction of reads in peaks (FRiP) >=20%. 2) Typical 'valley' pattern of KAS-seq signals on genetic regions can be seen in the heatmap or metagene profiles, sharp peaks arounds TSS, broad-basal enrichment on gene body and broad-strong enrichment on terminator regions. 3) Visualize KAS-seq data on genome browser (UCSC, igv or WashU Epigenome Browser) and many significant KAS-seq peaks can be seen especially on genetic regions.
+If KAS-seq or spKAS-seq data are working well can be determined using by many ways: 1) Peaks number, >=50,000. or Fraction of reads in peaks (FRiP) >=25%. 2) Typical 'valley' pattern of KAS-seq signals on genetic regions can be seen in the heatmap or metagene profiles, sharp peaks arounds TSS, broad-basal enrichment on gene body and broad-strong enrichment on terminator regions. 3) Visualize KAS-seq data on genome browser (UCSC, igv or WashU Epigenome Browser) and many significant KAS-seq peaks can be seen especially on genetic regions.
 
 ## 4. How many mapped reads are required for regular KAS-seq or spKAS-seq data?
 
@@ -26,11 +26,11 @@ KAS-pipe2 provide a subcommand (KAS-pipe2 complexity) to calculate the library c
 
 ## 6. How to perform normalization for KAS-seq data? 
 
-We recommend that you can normalize the KAS-seq data based on deduplicated mapped reads if spike-in normalization is not available. Normalization factors can be calculated to make sure the number of deduplicated reads between KAS-seq data at the same level, then generate the normalized KAS-seq density file (bedGraph) based on normalization factors using 'KAS-pipe2 normalize'.
+We recommend that you can normalize the KAS-seq data based on deduplicated mapped reads or FPKM if spike-in normalization is not available. Normalization factors can be calculated to make sure the number of deduplicated reads between KAS-seq data at the same level, then generate the normalized KAS-seq density file (bedGraph) based on normalization factors using 'KAS-pipe2 normalize'.
 
-## 6. What are single-stranded enhancers?
+## 6. What are single-stranded transcribing enhancers?
 
-Single-stranded enhancers are those enhancers with KAS-seq peaks, which are 'single-stranded' active enhancers with higher activity and enrich unique sequence motifs. We found that all of these single-stranded active enhancers are with ATAC-seq peaks and Pol2 binding, some of them are with stable eRNA transcription.   
+Single-stranded transcribing enhancers are those enhancers with KAS-seq peaks, which are 'single-stranded' active enhancers with higher activity and enrich unique TFs motifs. We found that most single-stranded transcribing enhancers are with ATAC-seq peaks and Pol2 binding, some of them are also with stable eRNA transcription.   
 
 ## 7. What is the pausing index? and how the pausing index can be calculated using KAS-seq?
 
@@ -42,7 +42,7 @@ Transcription termination is the process where a nascent RNA is released from it
 
 ## 9. How many replicates are required to perform a differential KAS-seq analysis? 
 
-We recommend at least 3 replicates for differential KAS-seq analysis per condition. We mainly use DESeq2 to perform differential KAS-seq analysis, higher replicate numbers can marginally minimize false positives.
+We recommend at least 3 replicates for differential KAS-seq analysis per condition. We mainly use DESeq2 to perform differential RNA Pols activity analysis for two-conditions KAS-seq experiments, and ImpulseDE2 to perform differential RNA Pols activity analysis for two-conditions for time-course KAS-seq experiments. Higher replicate numbers can marginally minimize false positives.
 
 ## My question wasn't answered here
 Please post your question to the [github discussion](https://github.com/Ruitulyu/KAS-pipe2/discussions) and ask your question there.
