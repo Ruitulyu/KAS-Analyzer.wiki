@@ -6,11 +6,11 @@
 
 ## 1. How to analyze KAS-seq data from species, which is not supported in KAS-Analyzer?
 
-Whether you want to analyze the KAS-seq data from a rare species using KAS-Analyzer, feel free to send the reference genome sequence and gene annotation to the authors: lvruitu@gmail.com or post the download link to KAS-Analyzer GitHub [issue](https://github.com/Ruitulyu/KAS-Analyzer/issues) or [discussion](https://github.com/Ruitulyu/KAS-Analyzer/discussions) session. We will update the new species to KAS-Analyzer as soon as possible. 
+If you're interested in analyzing KAS-seq data from rare species using KAS-Analyzer, simply provide the reference genome sequence and gene annotation to the authors. You can send these materials to [lvruitu@gmail.com](mailto:lvruitu@gmail.com), or post the download link in the KAS-Analyzer GitHub [issue](https://github.com/Ruitulyu/KAS-Analyzer/issues) or [discussion](https://github.com/Ruitulyu/KAS-Analyzer/discussions) section. The authors will promptly update KAS-Analyzer with the new species data.
 
-## 2. Do I need to install or activate KAS-Analyzer conda environment every time I use KAS-Analyzer? 
+## 2. Is it necessary to install or activate the KAS-Analyzer conda environment every time I use KAS-Analyzer?
 
-KAS-Analyzer included many top-performing tools in the NGS field, e.g bwa, bowtie2, deeptools, bedtools, samtools, macs2 or homer. If you don't want to activate KAS-Analyzer conda environment when you use KAS-Analyzer, you need to make sure all the required tools can be revoked in your system, which can be check via 'KAS-Analyzer install -check' in the terminal. However, I still recommend you activate KAS-Analyzer conda environment when you want to generate some plots or perform differential KAS-seq analysis, because these tools usually need to load some R packages.
+KAS-Analyzer incorporates numerous top-performing tools from the NGS field, such as bwa, bowtie2, epic2, deeptools, bedtools, samtools, macs2, and homer. If you prefer not to activate the KAS-Analyzer conda environment each time you use KAS-Analyzer, ensure that all required tools are accessible in your system. You can verify this by running 'KAS-Analyzer install -check' in the terminal. Nonetheless, it is recommended to activate the KAS-Analyzer conda environment when generating plots or performing differential KAS-seq analysis, as these tasks typically require loading specific R packages.
 
 ## 3. How can I tell if my KAS-seq or spKAS-seq data are working well? 
 
